@@ -22,7 +22,7 @@ chown root:root /etc/wireguard/proton.conf
 chmod 600 /etc/wireguard/proton.conf
 
 echo "[+] 4. Aktywacja wireguard"
-wg-quick up proton
+wg-quick up <Nazwa_Pliku_Konfiguracyjnego>
 
 echo "Status VPN'a"
 curl ifconfig.me
