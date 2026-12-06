@@ -32,7 +32,7 @@ umask 077
 tshark -i "$INTERFEJS" -a duration:30 -w "$PLIK"
 
 echo "[+] 6. Wyswietlenie przechwyconych pakietow"
-tshark -r "$PLIK" -c 20
+tshark -r - -c 20 < "$PLIK" || echo "[!] Nie udalo sie wyswietlic podgladu pakietow"
 
 echo "[+] 7. Zapis informacji do dziennika"
 echo "$(date) - Przechwycono ruch na interfejsie $INTERFEJS: $PLIK" \
